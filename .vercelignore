@@ -1,0 +1,8 @@
+scripts/image-originals
+public/images/pz-logo.jpg
+*.tmp
+.git
+.next
+node_modules
+README.md
+AGENTS.md

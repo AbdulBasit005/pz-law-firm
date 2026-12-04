@@ -1,0 +1,47 @@
+"use client";
+
+import { RESOURCES_CONTENT } from "@/content/resources";
+import { UI } from "@/content/ui";
+import { useLanguage } from "./LanguageProvider";
+import { Hero } from "./Hero";
+import { ResourcesView } from "./ResourcesView";
+import { CtaBanner } from "./CtaBanner";
+
+export function ResourcesClient() {
+  const { language } = useLanguage();
+  const isUr = language === "ur";
+  const copy = isUr ? RESOURCES_CONTENT.ur : RESOURCES_CONTENT.en;
+  const ui = isUr ? UI.ur : UI.en;
+  const dir = isUr ? "rtl" : "ltr";
+
+  return (
+    <div dir={dir} lang={language}>
+      <Hero
+        eyebrow={copy.eyebrow}
+        title={copy.h1}
+        subtitle={copy.intro}
+        breadcrumb={[
+          { label: ui.home, href: "/" },
+          { label: ui.resources },
+        ]}
+        dir={dir}
+        lang={language}
+        compact
+      />
+
+      <section className="py-14 sm:py-18">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <ResourcesView />
+        </div>
+      </section>
+
+      <CtaBanner
+        heading={copy.ctaHeading}
+        text={copy.ctaText}
+        buttonLabel={copy.ctaButton}
+        dir={dir}
+        lang={language}
+      />
+    </div>
+  );
+}
