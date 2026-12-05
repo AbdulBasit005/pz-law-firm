@@ -258,7 +258,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     howWeCanHelp:
-      "We can compare the options for your situation, register your business, and draft the partnership deed or company documents. [Contact us] for a consultation.",
+      "We can compare the options for your situation, register your business, and draft the partnership deed or company documents. [Contact us] to send an enquiry.",
   },
   {
     slug: "compliance-calendar-private-limited-company",

@@ -35,7 +35,7 @@ export function PracticeAreaTemplate({ area }: PracticeAreaTemplateProps) {
           { label: isUr ? area.urdu.name : area.name },
         ]}
         primaryCta={{
-          label: isUr ? "مشاورت کی درخواست کریں" : "Contact us about this service",
+          label: isUr ? "پوچھ گچھ بھیجیں" : "Enquire about this service",
           href: `/contact?service=${encodeURIComponent(area.slug)}`,
         }}
         dir={dir}
@@ -102,7 +102,7 @@ export function PracticeAreaTemplate({ area }: PracticeAreaTemplateProps) {
 
             <div className="glass-panel-strong rounded-[1.75rem] border-l-4 border-l-accent-500 p-6 sm:p-8">
               <h3 className="text-xl font-bold text-ink-900">
-                {isUr ? area.urdu.contactHeading : "Discuss your matter"}
+                {isUr ? area.urdu.contactHeading : "Send an enquiry"}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-stone-700 sm:text-base">
                 {isUr
@@ -115,7 +115,7 @@ export function PracticeAreaTemplate({ area }: PracticeAreaTemplateProps) {
                   className="btn-pill inline-flex items-center gap-2 bg-accent-500 px-5 py-3 text-sm font-semibold text-white hover:bg-accent-600"
                 >
                   <span>
-                    {isUr ? area.urdu.contactButton : "Request a consultation"}
+                    {isUr ? area.urdu.contactButton : "Send an enquiry"}
                   </span>
                   <ArrowRightIcon
                     className={`h-4 w-4 ${isUr ? "rotate-180" : ""}`}
@@ -155,13 +155,13 @@ export function PracticeAreaTemplate({ area }: PracticeAreaTemplateProps) {
       </section>
 
       <CtaBanner
-        heading={isUr ? area.urdu.contactHeading : "Request a consultation"}
+        heading={isUr ? area.urdu.contactHeading : "Send an enquiry"}
         text={
           isUr
             ? area.urdu.contactText
             : "Have a notice, a filing deadline or a new venture? Send us a message, and we will respond within one working day."
         }
-        buttonLabel={isUr ? area.urdu.contactButton : "Request a consultation"}
+        buttonLabel={isUr ? area.urdu.contactButton : "Send an enquiry"}
         buttonHref={`/contact?service=${encodeURIComponent(area.slug)}`}
         dir={dir}
         lang={language}

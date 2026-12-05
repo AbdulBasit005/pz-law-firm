@@ -20,7 +20,7 @@ export const FIRM_INFO = {
   phoneHref: "tel:+923332722414",
   whatsappNumber: "923332722414",
   whatsappHref:
-    "https://wa.me/923332722414?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20request%20a%20consultation%20with%20PZ%20Law%20Firm.",
+    "https://wa.me/923332722414?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20send%20an%20enquiry%20to%20PZ%20Law%20Firm.",
   email: "pz.lawfirmislamabad@gmail.com",
   emailHref: "mailto:pz.lawfirmislamabad@gmail.com",
   emailUr: "pz.lawfirmislamabad@gmail.com",
@@ -47,12 +47,21 @@ export const FIRM_INFO = {
 
 export const NAVIGATION_ITEMS = [
   { label: "Home", labelUr: "صفحہ اول", href: "/" },
-  { label: "About", labelUr: "تعارف", href: "/about" },
+  { label: "About the Firm", labelUr: "فرم کا تعارف", href: "/about" },
+  { label: "Our Team", labelUr: "ہماری ٹیم", href: "/about#team" },
   { label: "Practice Areas", labelUr: "شعبہ ہائے قانون", href: "/practice-areas" },
-  { label: "Insights", labelUr: "مضامین", href: "/insights" },
+  {
+    label: "Insights & Publications",
+    labelUr: "مضامین و اشاعتیں",
+    href: "/insights",
+  },
+  { label: "Contact", labelUr: "رابطہ", href: "/contact" },
+] as const;
+
+/** Secondary pages kept live but demoted from primary nav. */
+export const SECONDARY_NAV_ITEMS = [
   { label: "Resources", labelUr: "وسائل", href: "/resources" },
   { label: "FAQ", labelUr: "سوالات", href: "/faq" },
-  { label: "Contact", labelUr: "رابطہ", href: "/contact" },
 ] as const;
 
 export const LEGAL_LINKS = [

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(FIRM_INFO.siteUrl),
   title: "Tax and Corporate Lawyers in Islamabad | PZ Law Firm",
   description:
-    "PZ Law Firm advises businesses and individuals in Islamabad on income tax, sales tax, company law, trusts and trademarks. Request a consultation.",
+    "PZ Law Firm advises businesses and individuals in Islamabad on income tax, sales tax, company law, trusts and trademarks. Contact us to send an enquiry.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

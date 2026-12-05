@@ -6,7 +6,11 @@ export interface PracticeArea {
   shortName: string;
   seoTitle: string; // < 60 chars
   metaDescription: string; // < 155 chars
-  categoryTag: "Tax" | "Corporate" | "Trusts, Trademarks & Compliance";
+  categoryTag:
+    | "Tax Advisory & Litigation"
+    | "Corporate & Commercial Law"
+    | "International Business Services"
+    | "Regulatory & AML Compliance";
   intro: string;
   helpItems: string[];
   commonQuestions: FaqItem[];
@@ -32,15 +36,15 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Income Tax Lawyer in Islamabad | PZ Law Firm",
     metaDescription:
       "Income tax notices, audits, assessments, recovery stays and appeals before CIR(A), ATIR and the High Court in Islamabad.",
-    categoryTag: "Tax",
+    categoryTag: "Tax Advisory & Litigation",
     intro:
-      "An income tax notice, an assessment or a recovery demand needs a careful and timely reply. We advise individuals and businesses on income tax matters and represent them at each stage.",
+      "We provide income tax return filing, tax planning, FBR notices and replies, tax assessments, audits, appeals and dispute resolution. Our services help individuals and businesses manage their tax obligations and resolve tax-related matters.",
     helpItems: [
-      "Reviewing and replying to notices and audit queries",
-      "Representing you in assessment and amendment proceedings",
+      "Income tax return filing and tax planning",
+      "Reviewing and replying to FBR notices and audit queries",
+      "Tax assessments, audits and dispute resolution",
       "Appeals to the Commissioner (Appeals), the Appellate Tribunal and the High Court",
       "Stay of recovery and bank attachment matters",
-      "Registration, filing and tax planning advice",
     ],
     commonQuestions: [
       {
@@ -61,16 +65,16 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "انکم ٹیکس مشاورت اور تنازعات",
-      categoryTag: "ٹیکس",
+      categoryTag: "ٹیکس مشاورت و مقدمات",
       intro:
-        "انکم ٹیکس کا نوٹس، اسیسمنٹ یا ریکوری کا مطالبہ بروقت اور محتاط جواب کا متقاضی ہوتا ہے۔ ہم افراد اور کاروباری اداروں کو انکم ٹیکس معاملات میں مشورہ دیتے ہیں اور ہر مرحلے پر نمائندگی کرتے ہیں۔",
+        "ہم انکم ٹیکس ریٹرن فائلنگ، ٹیکس پلاننگ، ایف بی آر نوٹسز و جوابات، ٹیکس اسیسمنٹس، آڈٹس، اپیلیں اور تنازعات کا حل فراہم کرتے ہیں۔ ہماری خدمات افراد اور کاروباری اداروں کو ٹیکس ذمہ داریاں سنبھالنے اور ٹیکس سے متعلق معاملات حل کرنے میں مدد دیتی ہیں۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
       helpItems: [
-        "نوٹسز اور آڈٹ سوالات کا جائزہ لینا اور تحریری جواب تیار کرنا",
-        "اسیسمنٹ اور ترمیمِ اسیسمنٹ کی کارروائی میں نمائندگی",
+        "انکم ٹیکس ریٹرن فائلنگ اور ٹیکس پلاننگ",
+        "ایف بی آر نوٹسز اور آڈٹ سوالات کا جائزہ و تحریری جواب",
+        "ٹیکس اسیسمنٹس، آڈٹس اور تنازعات کا حل",
         "کمشنر (اپیلز)، ایپیلیٹ ٹربیونل اور ہائی کورٹ میں اپیلیں",
         "ریکوری روکنے (اسٹے) اور بینک اکاؤنٹ اٹیچمنٹ کے معاملات",
-        "ٹیکس رجسٹریشن، ریٹرن فائلنگ اور ٹیکس منصوبہ بندی پر مشاورت",
       ],
       questionsHeading: "عام سوالات",
       commonQuestions: [
@@ -92,8 +96,8 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       ],
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
-        "اگر آپ کو انکم ٹیکس کا نوٹس موصول ہوا ہے یا مشاورت درکار ہے تو ہم سے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+        "اگر آپ کو انکم ٹیکس کا نوٹس موصول ہوا ہے یا پوچھ گچھ درکار ہے تو ہم سے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -103,15 +107,15 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Sales Tax Lawyer in Islamabad | PZ Law Firm",
     metaDescription:
       "Sales tax registration, show-cause replies, audits, withholding compliance, refund claims and appeals under the Sales Tax Act.",
-    categoryTag: "Tax",
+    categoryTag: "Tax Advisory & Litigation",
     intro:
-      "Sales tax and withholding rules affect almost every business. We help you register, file correctly, respond to audits and claim refunds.",
+      "We assist businesses with federal and provincial sales tax registration, return filing, withholding tax compliance, notices, audits and appeals. Our services cover FBR, PRA, SRB, KPRA and BRA requirements.",
     helpItems: [
-      "Sales tax registration and compliance advice",
-      "Responding to show-cause notices, audits and recovery action",
-      "Appeals under the Sales Tax Act, 1990",
+      "Federal and provincial sales tax registration and return filing",
       "Withholding tax compliance and statements",
-      "Refund claims and related disputes",
+      "Responding to show-cause notices, audits and recovery action",
+      "Appeals under applicable sales tax laws",
+      "Refund claims and related disputes (FBR, PRA, SRB, KPRA, BRA)",
     ],
     commonQuestions: [
       {
@@ -132,16 +136,16 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "سیلز ٹیکس اور ودہولڈنگ",
-      categoryTag: "ٹیکس",
+      categoryTag: "ٹیکس مشاورت و مقدمات",
       intro:
-        "سیلز ٹیکس اور ودہولڈنگ کے قواعد تقریباً ہر کاروبار پر اثر انداز ہوتے ہیں۔ ہم رجسٹریشن، درست فائلنگ، آڈٹ کے جواب اور ریفنڈ کے حصول میں آپ کی مدد کرتے ہیں۔",
+        "ہم کاروباری اداروں کو وفاقی اور صوبائی سیلز ٹیکس رجسٹریشن، ریٹرن فائلنگ، ودہولڈنگ ٹیکس تعمیل، نوٹسز، آڈٹس اور اپیلوں میں مدد دیتے ہیں۔ ہماری خدمات ایف بی آر، پی آر اے، ایس آر بی، کے پی آر اے اور بی آر اے کے تقاضوں کا احاطہ کرتی ہیں۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
       helpItems: [
-        "سیلز ٹیکس رجسٹریشن اور تعمیل سے متعلق مشاورت",
-        "شوکاز نوٹسز، آڈٹس اور ریکوری کارروائی کا جواب دینا",
-        "سیلز ٹیکس ایکٹ 1990 کے تحت اپیلیں",
+        "وفاقی و صوبائی سیلز ٹیکس رجسٹریشن اور ریٹرن فائلنگ",
         "ودہولڈنگ ٹیکس کی تعمیل اور اسٹیٹمنٹس",
-        "ریفنڈ کلیمز اور ان سے متعلقہ تنازعات",
+        "شوکاز نوٹسز، آڈٹس اور ریکوری کارروائی کا جواب دینا",
+        "قابلِ اطلاق سیلز ٹیکس قوانین کے تحت اپیلیں",
+        "ریفنڈ کلیمز اور متعلقہ تنازعات (ایف بی آر، پی آر اے، ایس آر بی، کے پی آر اے، بی آر اے)",
       ],
       questionsHeading: "عام سوالات",
       commonQuestions: [
@@ -164,7 +168,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
         "سیلز ٹیکس رجسٹریشن، آڈٹ یا شوکاز نوٹس کے حوالے سے رہنمائی کے لیے پیغام بھیجیں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -174,7 +178,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Company Registration Lawyer in Islamabad | PZ Law Firm",
     metaDescription:
       "SECP company incorporation, memoranda and articles, annual returns, AGMs, statutory registers and corporate filings in Islamabad.",
-    categoryTag: "Corporate",
+    categoryTag: "Corporate & Commercial Law",
     intro:
       "We incorporate companies with the SECP and keep them compliant afterwards, so that filings are made on time and records are in order.",
     helpItems: [
@@ -203,7 +207,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "کمپنی کی رجسٹریشن اور تعمیل",
-      categoryTag: "کارپوریٹ قانون",
+      categoryTag: "کارپوریٹ و کمرشل قانون",
       intro:
         "ہم ایس ای سی پی (SECP) کے ساتھ کمپنیوں کی رجسٹریشن کرتے ہیں اور بعد ازاں قانونی تقاضوں کی تکمیل یقینی بناتے ہیں تاکہ فائلنگ بروقت اور ریکارڈ درست رہے۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
@@ -235,7 +239,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
         "کمپنی رجسٹریشن یا ایس ای سی پی فائلنگ کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -245,7 +249,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Business Setup Lawyer in Islamabad | PZ Law Firm",
     metaDescription:
       "Guidance on sole proprietorships, partnerships, LLPs and companies in Pakistan, partnership deeds, FBR registrations and contracts.",
-    categoryTag: "Corporate",
+    categoryTag: "Corporate & Commercial Law",
     intro:
       "The structure you choose affects your liability, your tax and your future funding. We help you choose between a sole proprietorship, a partnership or AOP, a limited liability partnership and a company, and register it correctly.",
     helpItems: [
@@ -274,7 +278,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "کاروباری سیٹ اپ اور ساخت",
-      categoryTag: "کارپوریٹ قانون",
+      categoryTag: "کارپوریٹ و کمرشل قانون",
       intro:
         "کاروباری ڈھانچے کا انتخاب آپ کی ذاتی ذمہ داری، ٹیکس اور مستقبل کی سرمایہ کاری پر اثر ڈالتا ہے۔ ہم آپ کو سول پروپرائٹر شپ، پارٹنرشپ (AOP)، ایل ایل پی اور کمپنی میں سے موزوں انتخاب اور درست رجسٹریشن میں مدد دیتے ہیں۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
@@ -305,32 +309,32 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       ],
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
-        "نیا کاروبار شروع کرنے یا ڈھانچے کے انتخاب پر مشاورت کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+        "نیا کاروبار شروع کرنے یا ڈھانچے کے انتخاب پر پوچھ گچھ کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
-    slug: "uk-company-formation-and-llc",
-    name: "UK Company Formation and LLC",
-    shortName: "UK Co. & LLC",
-    seoTitle: "UK Company & LLC Formation | PZ Law Firm Islamabad",
+    slug: "international-company-formation",
+    name: "International Company Formation",
+    shortName: "International Formation",
+    seoTitle: "International Company Formation | PZ Law Firm Islamabad",
     metaDescription:
-      "UK limited company formation and LLC setup guidance for Pakistan-based founders, including structure, filings and cross-border compliance notes.",
-    categoryTag: "Corporate",
+      "International business setup including UK company formation, overseas structuring and related corporate documentation and compliance.",
+    categoryTag: "International Business Services",
     intro:
-      "We assist individuals and businesses in Pakistan with UK company formation and LLC structuring — from choosing the right vehicle to preparing incorporation papers and coordinating post-incorporation steps.",
+      "We assist clients with international business setup, including UK company formation, overseas business structuring and related corporate documentation and compliance matters.",
     helpItems: [
-      "Advising on UK private limited company versus LLC options for your use case",
+      "UK private limited company (Ltd) and LLP formation guidance",
+      "Overseas business structuring and vehicle selection notes",
       "Name availability checks and incorporation document preparation",
-      "Registered office, director/member particulars and beneficial ownership notes",
-      "Coordination of Companies House filings and first-year compliance reminders",
-      "Cross-border structuring notes for Pakistan-based founders and groups",
+      "Registered office, director particulars and beneficial ownership notes",
+      "Cross-border documentation and first-year compliance reminders",
     ],
     commonQuestions: [
       {
-        question: "What is the difference between a UK limited company and an LLC?",
+        question: "Is an LLC the usual UK company form?",
         answer:
-          "A UK private limited company (Ltd) is incorporated under UK company law with shares, directors and Companies House filings. An LLC is a limited liability company form used mainly in other jurisdictions (for example the United States). We help you compare liability, governance, banking and tax reporting implications before you choose.",
+          "No. In the UK the common limited vehicles are a private limited company (Ltd) and a limited liability partnership (LLP). LLC is terminology used mainly for entities in other jurisdictions (for example the United States). We help you compare liability, governance, banking and reporting implications before you choose.",
       },
       {
         question: "Can a Pakistan resident form a UK company?",
@@ -340,28 +344,28 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       {
         question: "What information is usually needed to start incorporation?",
         answer:
-          "Proposed company or LLC name, business activity, registered office arrangements, director or member details with identification documents, share or membership structure, and beneficial ownership particulars. Exact requirements depend on the jurisdiction and vehicle chosen.",
+          "Proposed company name, business activity, registered office arrangements, director details with identification documents, share structure, and beneficial ownership particulars. Exact requirements depend on the jurisdiction and vehicle chosen.",
       },
     ],
     urdu: {
-      name: "یو کے کمپنی فارمیشن اور ایل ایل سی",
-      categoryTag: "کارپوریٹ قانون",
+      name: "بین الاقوامی کمپنی فارمیشن",
+      categoryTag: "بین الاقوامی کاروباری خدمات",
       intro:
-        "ہم پاکستان میں مقیم افراد اور کاروباری اداروں کو یو کے کمپنی فارمیشن اور ایل ایل سی سٹرکچرنگ میں مدد دیتے ہیں — درست قانونی ڈھانچے کے انتخاب سے لے کر انکارپوریشن دستاویزات اور بعد از رجسٹریشن مراحل تک۔",
+        "ہم موکلین کو بین الاقوامی کاروباری سیٹ اپ میں مدد دیتے ہیں، بشمول یو کے کمپنی فارمیشن، بیرون ملک کاروباری سٹرکچرنگ اور متعلقہ کارپوریٹ دستاویزات و تعمیل۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
       helpItems: [
-        "یو کے پرائیویٹ لمیٹڈ کمپنی اور ایل ایل سی کے اختیارات پر مشاورت",
+        "یو کے پرائیویٹ لمیٹڈ کمپنی (Ltd) اور ایل ایل پی فارمیشن کی رہنمائی",
+        "بیرون ملک کاروباری سٹرکچرنگ اور قانونی ڈھانچے کے انتخاب پر نوٹس",
         "نام کی دستیابی اور انکارپوریشن دستاویزات کی تیاری",
-        "رجسٹرڈ آفس، ڈائریکٹر/ممبر تفصیلات اور حقیقی ملکیت کے نوٹس",
-        "کمپنیز ہاؤس فائلنگز اور پہلے سال کی تعمیل کی یاددہانیوں میں ہم آہنگی",
-        "پاکستان میں مقیم بانیوں اور گروپس کے لیے کراس بارڈر سٹرکچرنگ نوٹس",
+        "رجسٹرڈ آفس، ڈائریکٹر تفصیلات اور حقیقی ملکیت کے نوٹس",
+        "کراس بارڈر دستاویزات اور پہلے سال کی تعمیل کی یاددہانیاں",
       ],
       questionsHeading: "عام سوالات",
       commonQuestions: [
         {
-          question: "یو کے لمیٹڈ کمپنی اور ایل ایل سی میں کیا فرق ہے؟",
+          question: "کیا یو کے میں عام کمپنی فارم ایل ایل سی ہے؟",
           answer:
-            "یو کے پرائیویٹ لمیٹڈ کمپنی (Ltd) برطانوی کمپنی قانون کے تحت شیئرز، ڈائریکٹرز اور کمپنیز ہاؤس فائلنگز کے ساتھ قائم ہوتی ہے۔ ایل ایل سی زیادہ تر دیگر دائرہ ہائے اختیار (مثلاً امریکہ) میں استعمال ہونے والا لمیٹڈ لائبلٹی کمپنی فارم ہے۔ انتخاب سے پہلے ہم ذمہ داری، گورننس، بینکنگ اور ٹیکس رپورٹنگ کے اثرات کا موازنہ کرتے ہیں۔",
+            "نہیں۔ برطانیہ میں عام محدود ذمہ داری والے ڈھانچے پرائیویٹ لمیٹڈ کمپنی (Ltd) اور لمیٹڈ لائبلٹی پارٹنرشپ (LLP) ہیں۔ ایل ایل سی زیادہ تر دیگر دائرہ ہائے اختیار (مثلاً امریکہ) کی اصطلاح ہے۔ انتخاب سے پہلے ہم ذمہ داری، گورننس، بینکنگ اور رپورٹنگ کے اثرات کا موازنہ کرتے ہیں۔",
         },
         {
           question: "کیا پاکستان کا رہائشی یو کے کمپنی بنا سکتا ہے؟",
@@ -371,13 +375,13 @@ export const PRACTICE_AREAS: PracticeArea[] = [
         {
           question: "انکارپوریشن شروع کرنے کے لیے عام طور پر کیا معلومات درکار ہوتی ہیں؟",
           answer:
-            "مجوزہ کمپنی یا ایل ایل سی کا نام، کاروباری سرگرمی، رجسٹرڈ آفس کا انتظام، ڈائریکٹر یا ممبر کی تفصیلات مع شناختی دستاویزات، شیئر یا ممبرشپ ساخت، اور حقیقی ملکیت کی تفصیلات۔ درست تقاضے منتخب دائرہ اختیار اور ڈھانچے پر منحصر ہوتے ہیں۔",
+            "مجوزہ کمپنی کا نام، کاروباری سرگرمی، رجسٹرڈ آفس کا انتظام، ڈائریکٹر کی تفصیلات مع شناختی دستاویزات، شیئر ساخت، اور حقیقی ملکیت کی تفصیلات۔ درست تقاضے منتخب دائرہ اختیار اور ڈھانچے پر منحصر ہوتے ہیں۔",
         },
       ],
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
-        "یو کے کمپنی یا ایل ایل سی فارمیشن پر مشاورت کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+        "بین الاقوامی کمپنی فارمیشن پر پوچھ گچھ کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -387,7 +391,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Trust & Non-Profit Lawyer in Islamabad | PZ Law Firm",
     metaDescription:
       "Drafting trust deeds under the Islamabad Capital Territory Trust Act, 2020, registration, trustee duties and tax exemption advice.",
-    categoryTag: "Trusts, Trademarks & Compliance",
+    categoryTag: "Regulatory & AML Compliance",
     intro:
       "We help you create trusts and non-profit organisations that meet the legal requirements and keep their records in order.",
     helpItems: [
@@ -416,7 +420,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "ٹرسٹ، این پی اوز اور فلاحی ادارے",
-      categoryTag: "ٹرسٹ، ٹریڈ مارکس اور تعمیل",
+      categoryTag: "ریگولیٹری و اے ایم ایل تعمیل",
       intro:
         "ہم آپ کو ایسے ٹرسٹ اور غیر منافع بخش ادارے قائم کرنے میں مدد دیتے ہیں جو قانونی تقاضوں پر پورے اتریں اور ان کا ریکارڈ باقاعدگی سے مرتب رہے۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
@@ -447,8 +451,8 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       ],
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
-        "ٹرسٹ یا غیر منافع بخش ادارے کے قیام پر مشاورت کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+        "ٹرسٹ یا غیر منافع بخش ادارے کے قیام پر پوچھ گچھ کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -458,7 +462,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Trademark Registration Lawyer Islamabad | PZ Law Firm",
     metaDescription:
       "Trademark searches, IPO-Pakistan filings, objection replies, opposition proceedings, renewals and brand protection in Islamabad.",
-    categoryTag: "Trusts, Trademarks & Compliance",
+    categoryTag: "Regulatory & AML Compliance",
     intro:
       "Your brand is a business asset. We help you search, register and protect your trademark, and respond to objections.",
     helpItems: [
@@ -487,7 +491,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "ٹریڈ مارکس اور انٹلیکچوئل پراپرٹی",
-      categoryTag: "ٹرسٹ، ٹریڈ مارکس اور تعمیل",
+      categoryTag: "ریگولیٹری و اے ایم ایل تعمیل",
       intro:
         "آپ کا برانڈ آپ کے کاروبار کا اہم اثاثہ ہے۔ ہم ٹریڈ مارک کی تلاش، رجسٹریشن، تحفظ اور سرکاری اعتراضات کے جواب میں آپ کی مدد کرتے ہیں۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
@@ -519,7 +523,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
         "ٹریڈ مارک رجسٹریشن یا اعتراض کے نوٹس کے حوالے سے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
   {
@@ -529,7 +533,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     seoTitle: "Corporate Compliance & AML in Islamabad | PZ Law Firm",
     metaDescription:
       "Beneficial-ownership records, AML/CFT compliance policies, regulator query responses and compliance calendars in Islamabad.",
-    categoryTag: "Trusts, Trademarks & Compliance",
+    categoryTag: "Regulatory & AML Compliance",
     intro:
       "Regulators now expect businesses and professionals to maintain proper records and know who controls them. We help you put suitable systems in place.",
     helpItems: [
@@ -557,7 +561,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     urdu: {
       name: "ریگولیٹری تعمیل اور اے ایم ایل (AML)",
-      categoryTag: "ٹرسٹ، ٹریڈ مارکس اور تعمیل",
+      categoryTag: "ریگولیٹری و اے ایم ایل تعمیل",
       intro:
         "ریگولیٹرز اب کاروباری اداروں اور پیشہ ور افراد سے توقع رکھتے ہیں کہ وہ مکمل ریکارڈ برقرار رکھیں اور حقیقی ملکیت و کنٹرول کی معلومات رکھیں۔ ہم موزوں نظام قائم کرنے میں آپ کی مدد کرتے ہیں۔",
       helpHeading: "ہم کس طرح مدد کر سکتے ہیں",
@@ -588,7 +592,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       contactHeading: "اس شعبے کے بارے میں رابطہ کریں",
       contactText:
         "ریگولیٹری تعمیل یا اے ایم ایل ریکارڈ کے حوالے سے رہنمائی کے لیے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔",
-      contactButton: "مشاورت کی درخواست کریں",
+      contactButton: "پوچھ گچھ بھیجیں",
     },
   },
 ];

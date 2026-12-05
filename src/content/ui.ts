@@ -2,12 +2,12 @@ export const UI = {
   en: {
     home: "Home",
     contactUs: "Contact Us",
-    requestConsultation: "Request a consultation",
+    requestConsultation: "Send an enquiry",
     practiceAreas: "Practice Areas",
-    insights: "Insights",
+    insights: "Insights & Publications",
     resources: "Resources",
     faq: "FAQ",
-    about: "About",
+    about: "About the Firm",
     contact: "Contact",
     legal: "Legal",
     firm: "Firm",
@@ -22,7 +22,7 @@ export const UI = {
     responseCommitment: "Response commitment",
     responseCommitmentNote:
       "Please avoid sending confidential attachments until conflict checks are complete.",
-    loadingForm: "Loading consultation form...",
+    loadingForm: "Loading enquiry form...",
     footerBlurb:
       "Tax and corporate legal advice for businesses and individuals in Islamabad, Pakistan.",
     telephoneWhatsApp: "(Telephone / WhatsApp)",
@@ -52,23 +52,23 @@ export const UI = {
     month: "Month",
     postA: "Post A",
     postB: "Post B",
-    insightsEyebrow: "Insights",
+    insightsEyebrow: "Insights & Publications",
     insightsH1: "Legal guides and updates",
     insightsIntro:
       "Informational articles on Pakistani tax notices, corporate compliance, business structuring, trusts and trademarks.",
-    insightsCtaHeading: "Need advice on a specific notice or filing?",
+    insightsCtaHeading: "Have a question about a notice or filing?",
     insightsCtaText:
       "Send us a brief note about your matter, and we will respond within one working day.",
   },
   ur: {
     home: "صفحہ اول",
     contactUs: "رابطہ",
-    requestConsultation: "مشاورت کی درخواست کریں",
+    requestConsultation: "پوچھ گچھ بھیجیں",
     practiceAreas: "شعبہ ہائے قانون",
-    insights: "مضامین",
+    insights: "مضامین و اشاعتیں",
     resources: "وسائل",
     faq: "سوالات",
-    about: "تعارف",
+    about: "فرم کا تعارف",
     contact: "رابطہ",
     legal: "قانونی",
     firm: "فرم",
@@ -83,7 +83,7 @@ export const UI = {
     responseCommitment: "جواب کا عہد",
     responseCommitmentNote:
       "تعارضِ مفاد کی جانچ مکمل ہونے تک خفیہ دستاویزات نہ بھیجیں۔",
-    loadingForm: "مشاورتی فارم لوڈ ہو رہا ہے...",
+    loadingForm: "پوچھ گچھ کا فارم لوڈ ہو رہا ہے...",
     footerBlurb:
       "اسلام آباد، پاکستان میں افراد اور کاروباری اداروں کے لیے ٹیکس اور کارپوریٹ قانونی مشاورت۔",
     telephoneWhatsApp: "(ٹیلیفون / واٹس ایپ)",
@@ -113,11 +113,11 @@ export const UI = {
     month: "مہینہ",
     postA: "پوسٹ اے",
     postB: "پوسٹ بی",
-    insightsEyebrow: "مضامین",
+    insightsEyebrow: "مضامین و اشاعتیں",
     insightsH1: "قانونی رہنما مضامین اور اپڈیٹس",
     insightsIntro:
       "پاکستانی ٹیکس نوٹسز، کارپوریٹ کمپلائنس، کاروباری ڈھانچہ، ٹرسٹس اور ٹریڈ مارکس پر معلوماتی مضامین۔",
-    insightsCtaHeading: "کسی مخصوص نوٹس یا فائلنگ پر مشورہ چاہیے؟",
+    insightsCtaHeading: "کسی نوٹس یا فائلنگ کے بارے میں سوال ہے؟",
     insightsCtaText:
       "اپنے معاملے کا مختصر نوٹ بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔",
   },

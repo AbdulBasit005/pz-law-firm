@@ -2,19 +2,19 @@ export const HOME_CONTENT = {
   seo: {
     title: "Tax and Corporate Lawyers in Islamabad | PZ Law Firm",
     description:
-      "PZ Law Firm advises businesses and individuals in Islamabad on income tax, sales tax, company law, trusts and trademarks. Request a consultation.",
+      "PZ Law Firm advises businesses and individuals in Islamabad on income tax, sales tax, company law, trusts and trademarks. Contact us to send an enquiry.",
   },
   en: {
     eyebrow: "Tax and Corporate Law | Islamabad",
     h1: "Tax and corporate legal advice for businesses and individuals in Islamabad",
     subheadline:
       "Clear advice on tax, company law and compliance, from the first question to the final filing.",
-    ctaButton: "Request a consultation",
+    ctaButton: "Contact us",
     secondaryButton: "Explore practice areas",
     whatWeDoHeading: "What we do",
     whatWeDoAccent: "Focused legal support",
     whatWeDoIntro:
-      "Three practice pillars covering the tax, corporate and regulatory work businesses and individuals face most often in Pakistan.",
+      "Three practice pillars covering tax advisory and litigation, corporate and commercial work, and regulatory and AML compliance that businesses and individuals face most often in Pakistan.",
     whatWeDoCta: "View all practice areas",
     whatWeDoCards: [
       {
@@ -39,9 +39,9 @@ export const HOME_CONTENT = {
         title: "Corporate",
         eyebrow: "Formation · Filings · Governance",
         description:
-          "Company and business structuring, SECP incorporation and annual compliance, UK company and LLC formation, contracts and day-to-day corporate governance.",
+          "Company and business structuring, SECP incorporation and annual compliance, international company formation, contracts and day-to-day corporate governance.",
         href: "/practice-areas/company-incorporation-and-compliance",
-        secondaryHref: "/practice-areas/uk-company-formation-and-llc",
+        secondaryHref: "/practice-areas/international-company-formation",
         links: [
           {
             label: "Company Incorporation and Compliance",
@@ -52,19 +52,23 @@ export const HOME_CONTENT = {
             href: "/practice-areas/business-setup-and-structuring",
           },
           {
-            label: "UK Company Formation and LLC",
-            href: "/practice-areas/uk-company-formation-and-llc",
+            label: "International Company Formation",
+            href: "/practice-areas/international-company-formation",
           },
         ],
       },
       {
-        title: "Trusts, trademarks & compliance",
-        eyebrow: "Registration · Brand · Regulatory",
+        title: "Regulatory & AML Compliance",
+        eyebrow: "AML · Brand · Non-profits",
         description:
-          "ICT trust and non-profit registrations, trademark objections and filings, and regulatory / AML frameworks for entities that need them.",
-        href: "/practice-areas/trusts-non-profits-and-charities",
+          "Regulatory and AML frameworks, ICT trust and non-profit registrations, and trademark objections and filings for entities that need them.",
+        href: "/practice-areas/regulatory-compliance-and-aml",
         secondaryHref: "/practice-areas/trademarks-and-intellectual-property",
         links: [
+          {
+            label: "Regulatory Compliance and AML",
+            href: "/practice-areas/regulatory-compliance-and-aml",
+          },
           {
             label: "Trusts, Non-Profits and Charities",
             href: "/practice-areas/trusts-non-profits-and-charities",
@@ -72,10 +76,6 @@ export const HOME_CONTENT = {
           {
             label: "Trademarks and Intellectual Property",
             href: "/practice-areas/trademarks-and-intellectual-property",
-          },
-          {
-            label: "Regulatory Compliance and AML",
-            href: "/practice-areas/regulatory-compliance-and-aml",
           },
         ],
       },
@@ -113,22 +113,22 @@ export const HOME_CONTENT = {
     latestInsightsSubheading:
       "Plain-language guides on Pakistani tax notices, company compliance, trusts and trademarks.",
     viewAllInsights: "View all articles",
-    closingCtaHeading: "Discuss your matter with us",
+    closingCtaHeading: "Send an enquiry",
     closingCtaText:
       "Have a notice, a filing deadline or a new venture? Send us a message, and we will respond within one working day.",
-    closingCtaButton: "Request a consultation",
+    closingCtaButton: "Contact us",
   },
   ur: {
     eyebrow: "ٹیکس اور کارپوریٹ قانون | اسلام آباد",
     h1: "اسلام آباد میں کاروباری اداروں اور افراد کے لیے ٹیکس اور کارپوریٹ قانونی مشاورت",
     subheadline:
       "پہلے سوال سے لے کر حتمی فائلنگ تک، ٹیکس، کمپنی قانون اور تعمیل پر واضح اور قابلِ عمل مشورہ۔",
-    ctaButton: "مشاورت کی درخواست کریں",
+    ctaButton: "رابطہ کریں",
     secondaryButton: "قانونی شعبہ جات دیکھیں",
     whatWeDoHeading: "ہماری خدمات",
     whatWeDoAccent: "مرکوز قانونی معاونت",
     whatWeDoIntro:
-      "تین عملی ستون جو پاکستان میں افراد اور کاروباری اداروں کے زیادہ تر ٹیکس، کارپوریٹ اور ریگولیٹری معاملات کا احاطہ کرتے ہیں۔",
+      "تین عملی ستون جو ٹیکس مشاورت و مقدمات، کارپوریٹ و کمرشل کام، اور ریگولیٹری و اے ایم ایل تعمیل کا احاطہ کرتے ہیں جو پاکستان میں افراد اور کاروباری اداروں کو اکثر درپیش ہوتے ہیں۔",
     whatWeDoCta: "تمام شعبہ ہائے قانون دیکھیں",
     whatWeDoCards: [
       {
@@ -153,9 +153,9 @@ export const HOME_CONTENT = {
         title: "کارپوریٹ قانون",
         eyebrow: "تشکیل · فائلنگز · گورننس",
         description:
-          "کاروباری و کمپنی سٹرکچرنگ، ایس ای سی پی انکارپوریشن و سالانہ تعمیل، یو کے کمپنی اور ایل ایل سی فارمیشن، معاہدے اور روزمرہ کارپوریٹ گورننس۔",
+          "کاروباری و کمپنی سٹرکچرنگ، ایس ای سی پی انکارپوریشن و سالانہ تعمیل، بین الاقوامی کمپنی فارمیشن، معاہدے اور روزمرہ کارپوریٹ گورننس۔",
         href: "/practice-areas/company-incorporation-and-compliance",
-        secondaryHref: "/practice-areas/uk-company-formation-and-llc",
+        secondaryHref: "/practice-areas/international-company-formation",
         links: [
           {
             label: "کمپنی کی رجسٹریشن اور تعمیل",
@@ -166,19 +166,23 @@ export const HOME_CONTENT = {
             href: "/practice-areas/business-setup-and-structuring",
           },
           {
-            label: "یو کے کمپنی فارمیشن اور ایل ایل سی",
-            href: "/practice-areas/uk-company-formation-and-llc",
+            label: "بین الاقوامی کمپنی فارمیشن",
+            href: "/practice-areas/international-company-formation",
           },
         ],
       },
       {
-        title: "ٹرسٹ، ٹریڈ مارکس اور تعمیل",
-        eyebrow: "رجسٹریشن · برانڈ · ریگولیٹری",
+        title: "ریگولیٹری اور اے ایم ایل تعمیل",
+        eyebrow: "اے ایم ایل · برانڈ · غیر منافع بخش",
         description:
-          "آئی سی ٹی ٹرسٹ اور غیر منافع بخش رجسٹریشنز، ٹریڈ مارک اعتراضات و فائلنگز، اور جہاں درکار ہو ریگولیٹری / اے ایم ایل فریم ورک۔",
-        href: "/practice-areas/trusts-non-profits-and-charities",
+          "ریگولیٹری اور اے ایم ایل فریم ورک، آئی سی ٹی ٹرسٹ اور غیر منافع بخش رجسٹریشنز، اور ٹریڈ مارک اعتراضات و فائلنگز۔",
+        href: "/practice-areas/regulatory-compliance-and-aml",
         secondaryHref: "/practice-areas/trademarks-and-intellectual-property",
         links: [
+          {
+            label: "ریگولیٹری تعمیل اور اے ایم ایل",
+            href: "/practice-areas/regulatory-compliance-and-aml",
+          },
           {
             label: "ٹرسٹ، این پی اوز اور فلاحی ادارے",
             href: "/practice-areas/trusts-non-profits-and-charities",
@@ -186,10 +190,6 @@ export const HOME_CONTENT = {
           {
             label: "ٹریڈ مارکس اور انٹلیکچوئل پراپرٹی",
             href: "/practice-areas/trademarks-and-intellectual-property",
-          },
-          {
-            label: "ریگولیٹری تعمیل اور اے ایم ایل",
-            href: "/practice-areas/regulatory-compliance-and-aml",
           },
         ],
       },
@@ -227,9 +227,9 @@ export const HOME_CONTENT = {
     latestInsightsSubheading:
       "پاکستانی ٹیکس نوٹسز، کمپنی تعمیل، ٹرسٹ اور ٹریڈ مارکس سے متعلق معلوماتی مضامین (انگریزی میں)۔",
     viewAllInsights: "تمام مضامین دیکھیں",
-    closingCtaHeading: "اپنے معاملے پر بات کریں",
+    closingCtaHeading: "پوچھ گچھ بھیجیں",
     closingCtaText:
       "کیا آپ کو کوئی نوٹس موصول ہوا ہے، فائلنگ کی آخری تاریخ قریب ہے یا نیا کاروبار شروع کر رہے ہیں؟ ہمیں پیغام بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔",
-    closingCtaButton: "مشاورت کی درخواست کریں",
+    closingCtaButton: "رابطہ کریں",
   },
 } as const;

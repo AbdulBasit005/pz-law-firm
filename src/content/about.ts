@@ -28,12 +28,12 @@ export const ABOUT_CONTENT = {
     ],
     stats: [
       { value: "8", label: "Practice areas" },
-      { value: "8+", label: "Years of focused practice" },
+      { value: "2", label: "Team members" },
       { value: "1", label: "Working-day response aim" },
     ],
     featureBadge: "Islamabad",
     featureNote: "Tax · Corporate · Compliance",
-    discoverTeam: "Discover more about our advocates",
+    discoverTeam: "Discover more about our team",
     approachHeading: "Our approach",
     approachItems: [
       {
@@ -54,14 +54,15 @@ export const ABOUT_CONTENT = {
         description: "We tell you what to expect and by when.",
       },
     ],
-    teamHeading: "Our advocates",
-    teamNote: "Advocates enrolled to practise in Pakistan.",
+    teamHeading: "Our Team",
+    teamNote:
+      "Professional profiles with roles and qualifications stated on a verified basis.",
     readBio: "Read profile",
     hideBio: "Hide profile",
-    ctaHeading: "Request a consultation",
+    ctaHeading: "Send an enquiry",
     ctaText:
       "Have a notice, a filing deadline or a new venture? Send us a message, and we will respond within one working day.",
-    ctaButton: "Request a consultation",
+    ctaButton: "Contact us",
   },
   ur: {
     eyebrow: "فرم کا تعارف",
@@ -87,12 +88,12 @@ export const ABOUT_CONTENT = {
     ],
     stats: [
       { value: "8", label: "شعبہ ہائے قانون" },
-      { value: "8+", label: "سال مرکوز پریکٹس" },
+      { value: "2", label: "ٹیم ممبرز" },
       { value: "1", label: "کاروباری دن میں جواب کا ہدف" },
     ],
     featureBadge: "اسلام آباد",
     featureNote: "ٹیکس · کارپوریٹ · تعمیل",
-    discoverTeam: "ہمارے ایڈووکیٹس کے بارے میں مزید جانیں",
+    discoverTeam: "ہماری ٹیم کے بارے میں مزید جانیں",
     approachHeading: "ہمارا انداز",
     approachItems: [
       {
@@ -113,14 +114,15 @@ export const ABOUT_CONTENT = {
         description: "ہم بتاتے ہیں کہ کیا توقع کریں اور کب تک۔",
       },
     ],
-    teamHeading: "ہمارے ایڈووکیٹس",
-    teamNote: "پاکستان میں پریکٹس کے لیے اندراج شدہ ایڈووکیٹس۔",
+    teamHeading: "ہماری ٹیم",
+    teamNote:
+      "کردار اور قابلیتیں تصدیق شدہ بنیاد پر بیان کی گئی ہیں۔",
     readBio: "پروفائل پڑھیں",
     hideBio: "پروفائل چھپائیں",
-    ctaHeading: "مشاورت کی درخواست کریں",
+    ctaHeading: "پوچھ گچھ بھیجیں",
     ctaText:
       "کیا آپ کو کوئی نوٹس موصول ہوا ہے، فائلنگ کی آخری تاریخ قریب ہے یا نیا کاروبار شروع کر رہے ہیں؟ ہمیں پیغام بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔",
-    ctaButton: "مشاورت کی درخواست کریں",
+    ctaButton: "رابطہ کریں",
   },
   teamMembers: [
     {
@@ -132,22 +134,22 @@ export const ABOUT_CONTENT = {
       focusUr: "ٹیکس تنازعات · کمپنی تعمیل · ٹرسٹ اور آئی پی",
       photo: "/images/bakhtawar-zafar.webp",
       credentials:
-        "CEO & Founder of PZ Law Firm. LL.B.; enrolled with the Islamabad Bar Association. Practises before the Islamabad High Court, ATIR, Commissioner (Appeals) and SECP-related corporate forums. Focus: income tax disputes, company compliance, trusts and trademarks.",
+        "CEO & Founder of PZ Law Firm. LL.B.; enrolled with the Islamabad Bar Association. Practising jurisdiction: Islamabad, including the Islamabad High Court, ATIR, Commissioner (Appeals) and SECP-related corporate forums. Focus: income tax disputes, company compliance, trusts and trademarks.",
       credentialsUr:
-        "پی زیڈ لاء فرم کی سی ای او اور بانی۔ ایل ایل بی؛ اسلام آباد بار ایسوسی ایشن میں اندراج شدہ۔ اسلام آباد ہائی کورٹ، اے ٹی آئی آر، کمشنر (اپیلز) اور ایس ای سی پی سے متعلق کارپوریٹ فورم پر پریکٹس۔ توجہ: انکم ٹیکس تنازعات، کمپنی تعمیل، ٹرسٹ اور ٹریڈ مارکس۔",
+        "پی زیڈ لاء فرم کی سی ای او اور بانی۔ ایل ایل بی؛ اسلام آباد بار ایسوسی ایشن میں اندراج شدہ۔ پریکٹس کا دائرہ اختیار: اسلام آباد، بشمول اسلام آباد ہائی کورٹ، اے ٹی آئی آر، کمشنر (اپیلز) اور ایس ای سی پی سے متعلق کارپوریٹ فورم۔ توجہ: انکم ٹیکس تنازعات، کمپنی تعمیل، ٹرسٹ اور ٹریڈ مارکس۔",
     },
     {
       name: "Ali Mustajab",
       nameUr: "علی مستجاب",
-      role: "Senior Associate",
-      roleUr: "سینئر ایسوسی ایٹ",
+      role: "Senior Associate, Tax & Corporate Law",
+      roleUr: "سینئر ایسوسی ایٹ، ٹیکس اور کارپوریٹ قانون",
       focus: "Tax advisory · SECP filings · Corporate structuring",
       focusUr: "ٹیکس مشاورت · ایس ای سی پی فائلنگز · کارپوریٹ سٹرکچرنگ",
       photo: "/images/ali-mustajab.webp",
       credentials:
-        "Ali Mustajab is a Senior Associate at PZ Law Firm, bringing over three years of professional experience in taxation, corporate law and regulatory compliance. A graduate of the University of the Punjab, he possesses practical legal knowledge and a strong understanding of Pakistan's tax and corporate regulatory framework. His areas of practice include income tax, sales tax, tax advisory, tax planning, tax compliance, corporate structuring, company incorporation, SECP filings, corporate governance, statutory compliance, business documentation and regulatory affairs. He advises businesses, entrepreneurs and corporate clients on a wide range of tax and corporate matters, helping them navigate complex legal and regulatory requirements and achieve effective compliance. At PZ Law Firm, he contributes to delivering strategic, commercially oriented and client-focused legal solutions with professionalism and integrity.",
+        "Senior Associate, Tax & Corporate Law at PZ Law Firm, with three years of professional experience in taxation, corporate law and regulatory compliance. Graduate of the University of the Punjab. Areas of practice include income tax, sales tax, tax advisory and compliance, corporate structuring, company incorporation, SECP filings, corporate governance, business documentation and regulatory affairs.",
       credentialsUr:
-        "علی مستجاب پی زیڈ لاء فرم میں سینئر ایسوسی ایٹ ہیں اور ٹیکس، کارپوریٹ قانون و ریگولیٹری تعمیل میں تین سال سے زائد پیشہ ورانہ تجربہ رکھتے ہیں۔ پنجاب یونیورسٹی کے گریجویٹ ہونے کے ناتے انہیں عملی قانونی علم اور پاکستان کے ٹیکس و کارپوریٹ ریگولیٹری ڈھانچے کی مضبوط سمجھ حاصل ہے۔ ان کے شعبہ ہائے عمل میں انکم ٹیکس، سیلز ٹیکس، ٹیکس مشاورت، ٹیکس پلاننگ، ٹیکس تعمیل، کارپوریٹ سٹرکچرنگ، کمپنی انکارپوریشن، ایس ای سی پی فائلنگز، کارپوریٹ گورننس، قانونی تعمیل، کاروباری دستاویزات اور ریگولیٹری امور شامل ہیں۔ وہ کاروباری اداروں، کاروباری افراد اور کارپوریٹ موکلین کو وسیع ٹیکس و کارپوریٹ معاملات پر مشورہ دیتے ہیں تاکہ پیچیدہ قانونی و ریگولیٹری تقاضوں میں رہنمائی اور مؤثر تعمیل ممکن ہو۔ پی زیڈ لاء فرم میں وہ حکمتِ عملی پر مبنی، کاروباری طور پر موزوں اور موکل پر مرکوز قانونی حل پیشہ ورانہ انداز اور دیانت داری کے ساتھ فراہم کرنے میں حصہ ڈالتے ہیں۔",
+        "پی زیڈ لاء فرم میں سینئر ایسوسی ایٹ، ٹیکس اور کارپوریٹ قانون؛ ٹیکس، کارپوریٹ قانون اور ریگولیٹری تعمیل میں تین سال کا پیشہ ورانہ تجربہ۔ پنجاب یونیورسٹی سے گریجویٹ۔ شعبہ ہائے عمل میں انکم ٹیکس، سیلز ٹیکس، ٹیکس مشاورت و تعمیل، کارپوریٹ سٹرکچرنگ، کمپنی انکارپوریشن، ایس ای سی پی فائلنگز، کارپوریٹ گورننس، کاروباری دستاویزات اور ریگولیٹری امور شامل ہیں۔",
     },
   ],
 } as const;

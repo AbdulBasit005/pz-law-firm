@@ -19,8 +19,8 @@ export function PracticeAreasIndexClient() {
         title={isUr ? "شعبہ ہائے قانون" : "Practice Areas"}
         subtitle={
           isUr
-            ? "ٹیکس، کمپنی قانون، کاروباری تشکیل، یو کے کمپنی و ایل ایل سی، ٹرسٹ، ٹریڈ مارکس اور ریگولیٹری تعمیل کے آٹھ مخصوص شعبوں میں مشاورت اور نمائندگی۔"
-            : "Focused legal advice and representation across eight core areas of tax, corporate, UK company and LLC formation, trust, trademark and regulatory law."
+            ? "ٹیکس مشاورت و مقدمات، کارپوریٹ و کمرشل قانون، بین الاقوامی کاروباری خدمات، اور ریگولیٹری و اے ایم ایل تعمیل کے شعبوں میں معلوماتی رہنمائی۔"
+            : "Informational guidance across tax advisory and litigation, corporate and commercial law, international business services, and regulatory and AML compliance."
         }
         breadcrumb={[
           { label: isUr ? "صفحہ اول" : "Home", href: "/" },
@@ -95,13 +95,13 @@ export function PracticeAreasIndexClient() {
       </section>
 
       <CtaBanner
-        heading={isUr ? "مشاورت کی درخواست کریں" : "Request a consultation"}
+        heading={isUr ? "پوچھ گچھ بھیجیں" : "Send an enquiry"}
         text={
           isUr
-            ? "اگر آپ کو کسی ٹیکس نوٹس، کارپوریٹ فائلنگ یا نئے کاروبار پر مشورہ درکار ہو تو رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔"
+            ? "اگر آپ کو کسی ٹیکس نوٹس، کارپوریٹ فائلنگ یا نئے کاروبار پر سوال ہو تو رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیں گے۔"
             : "Have a notice, a filing deadline or a new venture? Send us a message, and we will respond within one working day."
         }
-        buttonLabel={isUr ? "مشاورت کی درخواست کریں" : "Request a consultation"}
+        buttonLabel={isUr ? "رابطہ کریں" : "Contact us"}
         dir={dir}
         lang={language}
       />

@@ -61,10 +61,10 @@ export function AboutClient() {
                 className="font-serif text-[5.5rem] leading-none tracking-tight text-ink-900/90 sm:text-[7rem]"
                 aria-hidden="true"
               >
-                8+
+                ISB
               </p>
               <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-accent-600">
-                {isUr ? "سال تجربہ" : "Years experience"}
+                {isUr ? "اسلام آباد پریکٹس" : "Islamabad practice"}
               </p>
 
               <div className="relative mt-8 w-full max-w-[280px]">
@@ -190,7 +190,7 @@ export function AboutClient() {
 
               <div className="mt-8">
                 <a
-                  href="#our-advocates"
+                  href="#team"
                   className="group glass-panel-strong inline-flex w-full max-w-xl items-center justify-between gap-4 rounded-full px-5 py-3.5 text-sm font-semibold text-ink-900 transition-shadow hover:shadow-soft sm:px-6"
                 >
                   <span>{copy.discoverTeam}</span>
@@ -230,7 +230,7 @@ export function AboutClient() {
 
       {/* Team portraits */}
       <section
-        id="our-advocates"
+        id="team"
         className="scroll-mt-24 py-12 sm:py-16"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">

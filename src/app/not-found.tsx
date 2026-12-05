@@ -16,7 +16,7 @@ export default function NotFound() {
       <section className="py-12">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-sm text-stone-700">
           <p>
-            If you need assistance with a tax notice, company compliance matter, or consultation request, please{" "}
+            If you need assistance with a tax notice, company compliance matter, or have an enquiry, please{" "}
             <Link
               href="/contact"
               className="font-semibold text-ink-900 underline decoration-accent-500 underline-offset-4"

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ABOUT_CONTENT } from "@/content/about";
 import { FIRM_INFO } from "@/content/firm";
 import { HOME_CONTENT } from "@/content/home";
 import { BLOG_POSTS } from "@/content/posts";
@@ -67,7 +68,7 @@ export function HomeClient() {
                 href="/contact"
                 className="btn-pill inline-flex items-center gap-2 bg-accent-500 px-6 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-accent-600"
               >
-                <span>{isUr ? copy.ctaButton : "Contact Us"}</span>
+                <span>{copy.ctaButton}</span>
                 <ArrowRightIcon
                   className={`h-4 w-4 ${isUr ? "rotate-180" : ""}`}
                 />
@@ -80,34 +81,45 @@ export function HomeClient() {
               </Link>
             </div>
 
-            {/* Floating principal card */}
-            <div className="glass-panel-strong mt-4 flex max-w-md items-center gap-4 rounded-[1.5rem] p-3.5 sm:p-4">
-              <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-2xl bg-ink-900 ring-1 ring-white/40">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={FIRM_INFO.principalPhoto}
-                  alt={isUr ? FIRM_INFO.principalUr : FIRM_INFO.principal}
-                  width={56}
-                  height={56}
-                  className="h-full w-full object-cover object-top"
-                />
-              </div>
-              <div className="min-w-0">
+            {/* Team strip — both advocates */}
+            <div className="glass-panel-strong mt-4 max-w-md space-y-3 rounded-[1.5rem] p-3.5 sm:p-4">
+              <div className="flex items-center justify-between gap-2">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-600">
-                  {isUr ? FIRM_INFO.principalTitleUr : FIRM_INFO.principalTitle}
-                </p>
-                <p className="truncate text-sm font-bold text-ink-900">
-                  {isUr ? FIRM_INFO.principalUr : FIRM_INFO.principal}
+                  {isUr ? "ہماری ٹیم" : "Our Team"}
                 </p>
                 <Link
-                  href="/contact"
-                  className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-accent-600 hover:text-accent-700"
+                  href="/about#team"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-accent-600 hover:text-accent-700"
                 >
-                  {isUr ? "شروع کریں" : "Get Started"}
+                  {isUr ? "پروفائلز دیکھیں" : "View profiles"}
                   <ArrowRightIcon
                     className={`h-3 w-3 ${isUr ? "rotate-180" : ""}`}
                   />
                 </Link>
+              </div>
+              <div className="space-y-2.5">
+                {ABOUT_CONTENT.teamMembers.map((member) => (
+                  <div key={member.name} className="flex items-center gap-3">
+                    <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-2xl bg-ink-900 ring-1 ring-white/40">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={member.photo}
+                        alt={isUr ? member.nameUr : member.name}
+                        width={48}
+                        height={48}
+                        className="h-full w-full object-cover object-top"
+                      />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-bold text-ink-900">
+                        {isUr ? member.nameUr : member.name}
+                      </p>
+                      <p className="truncate text-[11px] text-stone-600">
+                        {isUr ? member.roleUr : member.role}
+                      </p>
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

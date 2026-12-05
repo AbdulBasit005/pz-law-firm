@@ -7,7 +7,7 @@ export const FAQ_CONTENT = {
   seo: {
     title: "Frequently Asked Questions | PZ Law Firm, Islamabad",
     description:
-      "Answers to common questions about FBR tax notices, company registration, business structure, trusts, trademarks and consultations.",
+      "Answers to common questions about FBR tax notices, company registration, business structure, trusts, trademarks and enquiries.",
   },
   en: {
     eyebrow: "Frequently Asked Questions",
@@ -17,7 +17,7 @@ export const FAQ_CONTENT = {
     ctaHeading: "Have a specific question about your matter?",
     ctaText:
       "Send us a brief note about your tax notice, company filing or registration question, and we will respond within one working day.",
-    ctaButton: "Request a consultation",
+    ctaButton: "Send an enquiry",
     items: [
       {
         question: "Do I need a lawyer to reply to a tax notice?",
@@ -37,7 +37,7 @@ export const FAQ_CONTENT = {
       {
         question: "Which business structure is best for me?",
         answer:
-          "It depends on your liability, tax, partners and funding plans. A short consultation usually settles this.",
+          "It depends on your liability, tax, partners and funding plans. A short discussion of your facts usually settles this.",
       },
       {
         question: "Can I register a trust for a charity or an orphanage?",
@@ -69,7 +69,7 @@ export const FAQ_CONTENT = {
     ctaHeading: "اپنے معاملے کے بارے میں مخصوص سوال ہے؟",
     ctaText:
       "اپنے ٹیکس نوٹس، کمپنی فائلنگ یا رجسٹریشن کے سوال کا مختصر نوٹ بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔",
-    ctaButton: "مشاورت کی درخواست کریں",
+    ctaButton: "پوچھ گچھ بھیجیں",
     items: [
       {
         question: "کیا ٹیکس نوٹس کا جواب دینے کے لیے وکیل ضروری ہے؟",
@@ -89,7 +89,7 @@ export const FAQ_CONTENT = {
       {
         question: "میرے لیے کون سا کاروباری ڈھانچہ بہتر ہے؟",
         answer:
-          "یہ ذمہ داری، ٹیکس، شراکت داروں اور سرمایہ کاری کے منصوبوں پر منحصر ہے۔ مختصر مشاورت سے عموماً فیصلہ ہو جاتا ہے۔",
+          "یہ ذمہ داری، ٹیکس، شراکت داروں اور سرمایہ کاری کے منصوبوں پر منحصر ہے۔ حقائق کی مختصر بات چیت سے عموماً فیصلہ ہو جاتا ہے۔",
       },
       {
         question: "کیا خیراتی ادارے یا یتیم خانے کے لیے ٹرسٹ رجسٹر ہو سکتا ہے؟",

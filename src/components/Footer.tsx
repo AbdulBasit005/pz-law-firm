@@ -2,7 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { FIRM_INFO, LEGAL_LINKS, NAVIGATION_ITEMS } from "@/content/firm";
+import {
+  FIRM_INFO,
+  LEGAL_LINKS,
+  NAVIGATION_ITEMS,
+  SECONDARY_NAV_ITEMS,
+} from "@/content/firm";
 import { PRACTICE_AREAS } from "@/content/practiceAreas";
 import { LEGAL_CONTENT } from "@/content/legal";
 import { UI } from "@/content/ui";
@@ -98,6 +103,16 @@ export function Footer() {
               <h2 className="text-base font-semibold text-white">{ui.firm}</h2>
               <ul className="space-y-2 text-sm text-ink-100/75">
                 {NAVIGATION_ITEMS.map((item) => (
+                  <li key={`${item.href}-${item.label}`}>
+                    <Link
+                      href={item.href}
+                      className="transition-colors hover:text-accent-300"
+                    >
+                      {isUr ? item.labelUr : item.label}
+                    </Link>
+                  </li>
+                ))}
+                {SECONDARY_NAV_ITEMS.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}

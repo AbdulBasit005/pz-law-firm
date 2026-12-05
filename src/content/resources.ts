@@ -19,7 +19,7 @@ export const RESOURCES_CONTENT = {
     eyebrow: "Resources",
     h1: "Resources and checklists",
     intro:
-      "Practical, plain-language checklists to help you prepare documents before a filing, deadline or consultation. These checklists are for general information only and do not constitute legal advice.",
+      "Practical, plain-language checklists to help you prepare documents before a filing, deadline or enquiry. These checklists are for general information only and do not constitute legal advice.",
     downloadChecklist: "Download checklist (.txt)",
     hidePreview: "Hide preview",
     previewItems: "Preview items",
@@ -27,7 +27,7 @@ export const RESOURCES_CONTENT = {
     ctaHeading: "Need assistance reviewing your documents?",
     ctaText:
       "Once you have gathered your papers, send us a brief summary and we will respond within one working day.",
-    ctaButton: "Request a consultation",
+    ctaButton: "Send an enquiry",
     emailSignup: {
       heading: "Receive checklist updates and legal notes",
       description:
@@ -49,7 +49,7 @@ export const RESOURCES_CONTENT = {
     eyebrow: "وسائل",
     h1: "وسائل اور چیک لسٹس",
     intro:
-      "فائلنگ، آخری تاریخ یا مشاورت سے پہلے دستاویزات تیار کرنے کے لیے سادہ زبان میں عملی چیک لسٹس۔ یہ صرف عمومی معلومات ہیں اور قانونی مشورہ نہیں۔",
+      "فائلنگ، آخری تاریخ یا پوچھ گچھ سے پہلے دستاویزات تیار کرنے کے لیے سادہ زبان میں عملی چیک لسٹس۔ یہ صرف عمومی معلومات ہیں اور قانونی مشورہ نہیں۔",
     downloadChecklist: "چیک لسٹ ڈاؤن لوڈ کریں (.txt)",
     hidePreview: "پیش نظارہ چھپائیں",
     previewItems: "آئٹمز دیکھیں",
@@ -57,7 +57,7 @@ export const RESOURCES_CONTENT = {
     ctaHeading: "دستاویزات کے جائزے میں مدد چاہیے؟",
     ctaText:
       "کاغذات جمع کر لینے کے بعد مختصر خلاصہ بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔",
-    ctaButton: "مشاورت کی درخواست کریں",
+    ctaButton: "پوچھ گچھ بھیجیں",
     emailSignup: {
       heading: "چیک لسٹ اپڈیٹس اور قانونی نوٹس حاصل کریں",
       description:

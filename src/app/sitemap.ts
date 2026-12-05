@@ -3,7 +3,7 @@ import { FIRM_INFO } from "@/content/firm";
 import { PRACTICE_AREAS } from "@/content/practiceAreas";
 import { BLOG_POSTS } from "@/content/posts";
 
-const LAST_MODIFIED = "2026-12-04";
+const LAST_MODIFIED = "2026-12-05";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = FIRM_INFO.siteUrl.replace(/\/$/, "");

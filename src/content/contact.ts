@@ -1,7 +1,7 @@
 export const CONTACT_CONTENT = {
   en: {
     eyebrow: "Contact",
-    h1: "Request a consultation",
+    h1: "Send an enquiry",
     subtitle:
       "Tell us briefly about your matter, and we will reply within one working day. Please do not send confidential documents through this form until we have confirmed that we can act for you.",
     form: {
@@ -17,7 +17,7 @@ export const CONTACT_CONTENT = {
         "Outline your question, notice deadline, or business requirement without attaching confidential documents.",
       acceptPrefix: "I have read and accept the",
       and: "and",
-      submit: "Request a consultation",
+      submit: "Send enquiry",
       submitting: "Sending...",
       successTitle: "Form submitted successfully",
       successBodyBefore:
@@ -32,7 +32,7 @@ export const CONTACT_CONTENT = {
   },
   ur: {
     eyebrow: "رابطہ",
-    h1: "مشاورت کی درخواست کریں",
+    h1: "پوچھ گچھ بھیجیں",
     subtitle:
       "اپنے معاملے کا مختصر بیان بھیجیں، ہم ایک کاروباری دن میں جواب دیں گے۔ جب تک ہم تصدیق نہ کریں کہ ہم آپ کے لیے کام کر سکتے ہیں، اس فارم کے ذریعے خفیہ دستاویزات نہ بھیجیں۔",
     form: {
@@ -48,7 +48,7 @@ export const CONTACT_CONTENT = {
         "اپنا سوال، نوٹس کی آخری تاریخ یا کاروباری ضرورت بیان کریں، خفیہ دستاویزات منسلک کیے بغیر۔",
       acceptPrefix: "میں نے پڑھا اور قبول کیا",
       and: "اور",
-      submit: "مشاورت کی درخواست کریں",
+      submit: "پوچھ گچھ بھیجیں",
       submitting: "بھیجا جا رہا ہے...",
       successTitle: "فارم کامیابی سے جمع ہو گیا",
       successBodyBefore:

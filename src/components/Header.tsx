@@ -38,13 +38,17 @@ export function Header() {
           className="hidden items-center gap-0.5 xl:flex"
         >
           {NAVIGATION_ITEMS.map((item) => {
+            const pathOnly = item.href.split("#")[0] ?? item.href;
             const active =
               item.href === "/"
                 ? pathname === "/"
-                : pathname === item.href || pathname.startsWith(`${item.href}/`);
+                : item.href.includes("#")
+                  ? false
+                  : pathname === pathOnly ||
+                    pathname.startsWith(`${pathOnly}/`);
             return (
               <Link
-                key={item.href}
+                key={`${item.href}-${item.label}`}
                 href={item.href}
                 className={`rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
                   active
@@ -128,14 +132,17 @@ export function Header() {
             className="flex flex-col space-y-1"
           >
             {NAVIGATION_ITEMS.map((item) => {
+              const pathOnly = item.href.split("#")[0] ?? item.href;
               const active =
                 item.href === "/"
                   ? pathname === "/"
-                  : pathname === item.href ||
-                    pathname.startsWith(`${item.href}/`);
+                  : item.href.includes("#")
+                    ? false
+                    : pathname === pathOnly ||
+                      pathname.startsWith(`${pathOnly}/`);
               return (
                 <Link
-                  key={item.href}
+                  key={`${item.href}-${item.label}`}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
                   className={`rounded-full px-4 py-2.5 text-base font-medium transition-colors ${
@@ -181,7 +188,7 @@ export function Header() {
               onClick={() => setMobileOpen(false)}
               className="btn-pill flex w-full items-center justify-center bg-ink-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-ink-800"
             >
-              {isUr ? "مشاورت کی درخواست کریں" : "Contact Us"}
+              {isUr ? "رابطہ کریں" : "Contact Us"}
             </Link>
             <div className="space-y-1 px-1 text-xs text-stone-600">
               <p>{isUr ? FIRM_INFO.addressUr : FIRM_INFO.address}</p>
